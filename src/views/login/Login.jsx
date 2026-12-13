@@ -6,7 +6,6 @@ import userIcon from "../../assets/user.svg";
 import lockIcon from "../../assets/lock.png";
 import passShowIcon from "../../assets/passShow.png";
 import passHideIcon from "../../assets/passHide.png";
-import googleLogo from "../../assets/GoogleLogo.png";
 
 export default function AuthPage() {
   const [mode, setMode] = useState("login");
@@ -254,31 +253,6 @@ export default function AuthPage() {
     setMode(next);
     setErrors({});
     setShowPassword(false);
-  };
-
-  // =========================================
-  // GOOGLE AUTH
-  // =========================================
-  const handleGoogleAuth = () => {
-    const googleUser = {
-      name: "Google User",
-      mobile: "google_" + Date.now(),
-      password: "",
-      via: "google",
-      loggedInAt: new Date().toISOString(),
-    };
-
-    saveUserToLocalStorage(googleUser);
-
-    window.dispatchEvent(
-      new Event("loginStatusChanged")
-    );
-
-    alert(
-      `${isLogin ? "Logged in" : "Signed up"} with Google`
-    );
-
-    navigate("/property");
   };
 
   return (
@@ -602,41 +576,6 @@ export default function AuthPage() {
             </button>
 
           </form>
-
-          {/* ======================================
-              DIVIDER
-          ====================================== */}
-
-          <div className="auth-divider">
-            <span>or</span>
-          </div>
-
-          {/* ======================================
-              GOOGLE BUTTON
-          ====================================== */}
-
-          <div className="auth-social-buttons">
-
-            <button
-              type="button"
-              className="auth-social-btn"
-              onClick={handleGoogleAuth}
-            >
-
-              <img
-                src={googleLogo}
-                alt="Google"
-                className="auth-social-icon"
-              />
-
-              {isLogin
-                ? "Log in"
-                : "Sign up"}{" "}
-              with Google
-
-            </button>
-
-          </div>
 
           {/* ======================================
               SWITCH LOGIN / REGISTER

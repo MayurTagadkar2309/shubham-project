@@ -395,59 +395,6 @@ const About = () => {
 
       </section>
 
-      <section className="team-section">
-
-        <div className="team-heading">
-
-          <span className="section-label">
-            OUR TEAM
-          </span>
-
-          <h2>
-            Meet Our <span>Team</span>
-          </h2>
-
-          <p>
-            Meet the team members who worked together
-            to create our property finder platform.
-          </p>
-
-        </div>
-
-        <div className="team-grid">
-
-          <TeamCard
-            image={member1}
-            name="Tanishka Adhav"
-            role="Developer"
-            description="Works on developing and improving the project."
-          />
-
-          <TeamCard
-            image={member2}
-            name="Pratiksha Shinde"
-            role="Developer"
-            description="Works on developing and improving the project."
-          />
-
-          <TeamCard
-            image={member3}
-            name="Vedika Yadav"
-            role="Developer"
-            description="Works on developing and improving the project."
-          />
-
-          <TeamCard
-            image={member4}
-            name="Gayatri Mhase"
-            role="Developer"
-            description="Works on developing and improving the project."
-          />
-
-        </div>
-
-      </section>
-
       <section className="contact-section" id="consultation">
 
         <div className="contact-heading">
